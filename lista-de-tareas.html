@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do List</title>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body>
+    <section class="w-full min-h-dvh dark:bg-mode-dark dark:text-text-white text-text-black bg-mode-light ">
+        <h1 class="text-center py-5 font-bold text-xl">To do List (Lista de tareas)</h1>
+        <nav class="w-full my-1 px-4" id="modeDrakLightSystem">
+            <span class="material-symbols-outlined w-fit p-0.5 mx-1 text-text-white bg-span-mode rounded-full cursor-pointer transition-normal duration-200 ease-out hover:scale-105" data-mode="light">light_mode</span>
+            <span class="material-symbols-outlined w-fit p-0.5 mx-1 cursor-pointer rounded-full transition-normal duration-200 ease-out hover:scale-105" data-mode="dark">dark_mode</span>
+            <span class="material-symbols-outlined w-fit p-0.5 mx-1 cursor-pointer rounded-full transition-normal duration-200 ease-out hover:scale-105" data-mode="system">computer</span>
+        </nav>
+        <!--Navegation category-->
+        <nav class="w-[70dvw] h-fit py-2 my-1 m-auto flex justify-evenly flex-wrap" id="navegation-category">
+            <button class="w-fit px-4 py-1 my-1 button-category bg-buttonCategoryActive cursor-pointer transition duration-200 ease-out hover:bg-buttonCategoryActive hover:text-mode-dark dark:hover:text-mode-light text-mode-light" data-filter="All">Todo</button>
+            <button class="w-fit px-4 py-1 my-1 button-category bg-buttonCategory-blue cursor-pointer transition duration-200 ease-out hover:bg-buttonCategoryActive hover:text-mode-dark dark:hover:text-mode-light text-mode-light" data-filter="complete">Completadas</button>
+            <button class="w-fit px-4 py-1 my-1 button-category bg-buttonCategory-blue cursor-pointer transition duration-200 ease-out hover:bg-buttonCategoryActive hover:text-mode-dark dark:hover:text-mode-light text-mode-light" data-filter="pending">Pendientes</button>
+        </nav>
+        <main class="w-[80dvw] h-fit py-3 mb-4 m-auto">
+            <form class="w-full flex flex-col items-center" action="" id="form">
+                <input class="w-full outline-none py-2 border input-task border-gray-200 px-2 dark:text-text-white text-text-black dark:bg-input-dark dark:border-none" type="text" placeholder="Ingrese su tarea" name="tarea" required max="12" min="2">
+                <p class="py-3 text-xl font-bold text-message-red hidden message">No se puede agregar un formato vacío</p>
+                <input class="w-full py-2 border border-gray-200 mt-4 bg-button-blue text-text-white rounded-xl cursor-pointer transition-normal duration-200 ease-out hover:bg-transparent hover:text-green-500" type="submit" value="Agregar tarea">
+            </form>
+            <nav class="w-full my-3">
+                <ul class="w-full h-fit py-3" id="container-template-ul">
+                    <template id="template-ul">
+                        <li class="w-full h-fit li-task border border-gray-100 flex flex-row justify-between items-center my-2">
+                            <h3 class="font-medium task">Ejercitarse</h3>
+                            <div class="w-fit px-2 py-2 flex flex-row justify-center items-center">
+                                <span class="material-symbols-outlined span-edit w-fit p-0.5 mx-1 rounded-xs bg-spanEdit-blue text-text-white transition-normal duration-200 ease-out hover:scale-105 cursor-pointer">edit</span>
+                                <span class="material-symbols-outlined span-close w-fit p-0.5 mx-1 rounded-xs bg-spanClose-blue text-textSpanClose-red transition-normal duration-200 ease-out hover:scale-105 cursor-pointer">close_small</span>
+                                <button class="w-fit h-fit px-3 span-delete py-1 mx-1 bg-buttunDelete-red rounded-xs text-text-white transition-normal duration-200 ease-out hover:scale-105 cursor-pointer">Eliminar tarea</button>
+                            </div>
+                        </li>
+                        <form class="w-full h-fit my-1 flex-col items-center hidden" action="">
+                            <div class="w-full h-fit flex flex-row items-center">
+                                <input class="w-full outline-none py-2 border border-gray-200 px-2 dark:text-text-white text-text-black dark:bg-input-dark dark:border-none" type="text" placeholder="Ingrese la nueva tarea" name="newTask">
+                                <span class="material-symbols-outlined btn-check-edit w-fit px-1 ml-2 rounded-xs bg-spanCheck-blue text-textSpan-Check transition-normal duration-200 ease-out hover:scale-105 cursor-pointer">check</span>
+                            </div>
+                            <p class="py-3 text-xl font-bold text-message-red hidden message-edit-task">No se puede agregar un formato vacío</p>
+                        </form>
+                    </template>
+                </ul>
+            </nav>
+        </main>
+    </section>
+
+    <script src="javascript/lista-de-tareas.js"></script>
+</body>
+</html>

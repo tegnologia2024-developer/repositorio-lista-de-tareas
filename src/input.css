@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+
+@custom-variant dark (&:where(.dark, .dark *));
+/*
+    Variables del mde dark, light y system
+*/
+
+@theme static {
+    --color-mode-dark: var(--color-slate-950);
+    --color-mode-light: var(--color-white);
+    --color-span-mode: color-mix(in srgb, var(--color-gray-500), transparent 70%);
+    --color-text-white: var(--color-white);
+    --color-text-black: var(--color-black);
+    --color-buttonCategory-blue: var(--color-blue-500);
+    --color-buttonCategoryActive: color-mix(in srgb, var(--color-slate-600), transparent 80%);
+    --color-input-dark: var(--color-slate-700);
+    --color-message-red: var(--color-red-500);
+    --color-button-blue: var(--color-blue-500);
+
+    --color-spanEdit-blue: var(--color-blue-400);
+    --color-textSpanClose-red: var(--color-red-600);
+    --color-textSpanCheck-green: var(--color-green-600);
+    --color-spanClose-blue: var(--color-blue-400);
+    --color-buttunDelete-red: var(--color-red-500);
+    --color-spanCheck-blue: var(--color-blue-400);
+    --color-textSpan-Check: var(--color-green-700);
+}
+
